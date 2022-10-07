@@ -28,7 +28,7 @@ Reduce the operating costs and offers support for the pharmacist
 
 There are some pharmacists who are struggling with understaffing. Thanks to pharmacy kiosks that can solve this problem. Kiosks play an important role for the patients without the involvement of pharmacists, which alleviates the pressure on them. 
 
-[ health kiosks](https://clinicsoncloud.com/) save time for the pharmacists so that they complete the other important tasks and practices at the same time, such as dispensing and prescribing. In this way, there are no requirements for pharmacies to hire medical staff and reduce operating costs. 
+ [health kiosks](https://clinicsoncloud.com/coc-kiosk/) save time for the pharmacists so that they complete the other important tasks and practices at the same time, such as dispensing and prescribing. In this way, there are no requirements for pharmacies to hire medical staff and reduce operating costs. 
 
 Improve the medication and protect the customer's privacy 
 
