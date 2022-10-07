@@ -1,4 +1,4 @@
-Do you want to know the importance of health kiosks? In the current healthcare industry, health kiosks have been applied widely. In the aspects of healthcare, the[ health kiosks](https://clinicsoncloud.com/) by clinics on the cloud make it easier for patients to register themselves, fill up the forms, and continue their medical practices with a reliable experience. 
+Do you want to know the importance of health kiosks? In the current healthcare industry, health kiosks have been applied widely. In the aspects of healthcare, the[ [ health kiosks](https://clinicsoncloud.com/coc-kiosk/)](https://clinicsoncloud.com/) by clinics on the cloud make it easier for patients to register themselves, fill up the forms, and continue their medical practices with a reliable experience. 
 
 Health kiosks are also starting to be used in pharmacies and offer quick services to customers. In this article, you will learn everything about the health kiosks in pharmacies. 
 
